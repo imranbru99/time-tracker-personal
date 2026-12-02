@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Filament\Desk\PersonalHourResource\Pages;
+
+use App\Filament\Desk\PersonalHourResource;
+use Filament\Resources\Pages\EditRecord as BasePage;
+
+class EditRecord extends BasePage
+{
+    protected static string $resource = PersonalHourResource::class;
+}
